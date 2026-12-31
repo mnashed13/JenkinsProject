@@ -1,0 +1,11 @@
+# Maven / TestNG generated output
+**/target/
+**/test-output/
+
+# IDE / OS
+.classpath
+.project
+.settings/
+*.iml
+.idea/
+.DS_Store
